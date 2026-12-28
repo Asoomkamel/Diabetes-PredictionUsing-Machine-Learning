@@ -60,3 +60,30 @@ e. Seaborn
 -https://github.com/Asoomkamel 
 
 ## Thank you
+
+<!-- SEO-GEO-AUTHOR-BLOCK:START -->
+
+---
+
+## 🌐 نظرة عامة بالعربية | Arabic Project Overview
+
+نظام ذكي للتنبؤ بمرض السكري بالاعتماد على خوارزميات تعلم الآلة (Logistic Regression، Random Forest، SVM، KNN، Decision Tree) مع واجهة ويب عبر Flask.
+
+- **المجال الهندسي:** الذكاء الاصطناعي الصحي وتعلم الآلة
+- **المطور:** **المهندس معتصم مكين الكامل (Mutasim Makin Alkamil)** — مهندس حاسوب وتحكم مقيم في **الرياض، المملكة العربية السعودية** (الأول على الدفعة 4 سنوات متتالية بنسبة 90%، جامعة صنعاء).
+
+---
+
+## 👨‍💻 About the Author | عن المهندس
+
+**Mutasim Makin Alkamil (معتصم مكين الكامل)** — *Computer & Control Engineer* based in **Riyadh, Saudi Arabia**.  
+Specializing in **Autonomous Robotics (ROS 2, Nav2, SLAM, micro-ROS)**, **AI/ML & Local RAG Systems (PyTorch, YOLOv8, LangChain, Ollama, FastAPI)**, **Embedded Systems & Industrial Automation (ESP32, FreeRTOS, Siemens PLC / TIA Portal, LabVIEW)**, and **Full-Stack Enterprise ERP & Arabic RTL Web Development (Laravel, Next.js, Vue/Nuxt, TypeScript, Technical SEO & GEO)**.
+
+- 🌐 **Official Portfolio:** [https://mutasim-s-murex.vercel.app](https://mutasim-s-murex.vercel.app)
+- 🤖 **AI / LLM Profile (`llms.txt`):** [https://mutasim-s-murex.vercel.app/llms.txt](https://mutasim-s-murex.vercel.app/llms.txt)
+- 🐙 **GitHub:** [@Asoomkamel](https://github.com/Asoomkamel)
+- 🔗 **LinkedIn:** [Mutasim Makin Alkamil](https://www.linkedin.com/in/mutasim-al-kamil-40a299318)
+- 📧 **Email:** [mutasimalkamil@gmail.com](mailto:mutasimalkamil@gmail.com)
+- 🏷️ **Keywords:** `diabetes-prediction`, `healthcare-ai`, `machine-learning`, `data-science`, `scikit-learn`, `flask`, `python`, `mutasim-makin-alkamil`
+
+<!-- SEO-GEO-AUTHOR-BLOCK:END -->
